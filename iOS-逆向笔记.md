@@ -1,12 +1,8 @@
-![](http://7xraw1.com1.z0.glb.clouddn.com/2017032765221iOS技术栈.png)
-
-![](http://7xraw1.com1.z0.glb.clouddn.com/2016110473551iOS-Advanced.png)
-
-![](http://7xraw1.com1.z0.glb.clouddn.com/2016110481824屏幕快照2016-08-11下午8.51.26.png)
-
-![](http://7xraw1.com1.z0.glb.clouddn.com/2017011026751whyiosre.png)
-
-![](http://7xraw1.com1.z0.glb.clouddn.com/2016121490422iPhone_CoreCpu.jpg)
+![iOS 技术栈](http://7xraw1.com1.z0.glb.clouddn.com/2017032765221iOS技术栈.png)
+![2016110473551iOS-Advanced.png](http://7xraw1.com1.z0.glb.clouddn.com/2016110473551iOS-Advanced.png)
+![2016110481824屏幕快照 2016-08-11 下午8.51.26.png](http://7xraw1.com1.z0.glb.clouddn.com/2016110481824%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202016-08-11%20%E4%B8%8B%E5%8D%888.51.26.png)
+![2017011026751whyiosre.png](http://7xraw1.com1.z0.glb.clouddn.com/2017011026751whyiosre.png)
+![2016121490422iPhone_CoreCpu.jpg](http://7xraw1.com1.z0.glb.clouddn.com/2016121490422iPhone_CoreCpu.jpg)
 
 > 就我个人经验来说，纯主观：黑灰产虽然来钱，但容易给人的心理造成影响，潜移默化地让人养成占小便宜、耍小聪明的习惯。一旦养成这种小家子气的习惯，就很难有 大 头脑、大 心脏来做 大 气的 大 事了。
 
