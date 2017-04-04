@@ -2,7 +2,7 @@
 
 ![](http://7xraw1.com1.z0.glb.clouddn.com/2016110473551iOS-Advanced.png)
 
-![](http://7xraw1.com1.z0.glb.clouddn.com/2016110481824屏幕快照 2016-08-11 下午8.51.26.png)
+![](http://7xraw1.com1.z0.glb.clouddn.com/2016110481824屏幕快照2016-08-11下午8.51.26.png)
 
 ![](http://7xraw1.com1.z0.glb.clouddn.com/2017011026751whyiosre.png)
 
