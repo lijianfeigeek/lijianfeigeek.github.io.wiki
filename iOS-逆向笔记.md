@@ -301,4 +301,4 @@ otool可以输出app的load commands，然后通过查看cryptid这个标志位�
       cryptid 0
 ```
 
-![](http://7xraw1.com1.z0.glb.clouddn.com/201703272100屏幕快照 2017-03-22 下午6.12.11.png)
+![](http://7xraw1.com1.z0.glb.clouddn.com/201703272100%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-03-22%20%E4%B8%8B%E5%8D%886.12.11.png)
