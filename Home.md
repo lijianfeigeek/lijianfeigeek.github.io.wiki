@@ -7,6 +7,7 @@
 
 # 网络
 - [HTTPS和SSL/TLS协议相关背景知识和运行过程](https://github.com/lijianfeigeek/lijianfeigeek.github.io/wiki/HTTPS%E5%92%8CSSL-TLS%E5%8D%8F%E8%AE%AE%E7%9B%B8%E5%85%B3%E8%83%8C%E6%99%AF%E7%9F%A5%E8%AF%86%E5%92%8C%E8%BF%90%E8%A1%8C%E8%BF%87%E7%A8%8B)
+- [iOS HTTP2.0 Server Push 代替 客户端轮询方案](https://github.com/lijianfeigeek/lijianfeigeek.github.io/wiki/iOS-HTTP2.0-Server-Push-%E4%BB%A3%E6%9B%BF-%E5%AE%A2%E6%88%B7%E7%AB%AF%E8%BD%AE%E8%AF%A2%E6%96%B9%E6%A1%88)
 
 # 工具
 - [iOS 开发者 Mac 磁盘清理
