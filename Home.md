@@ -2,7 +2,7 @@
 ## 工作方法
 - [如何精确理解leader布置的任务](https://github.com/lijianfeigeek/lijianfeigeek.github.io/wiki/%E5%A6%82%E4%BD%95%E7%B2%BE%E7%A1%AE%E7%90%86%E8%A7%A3leader%E5%B8%83%E7%BD%AE%E7%9A%84%E4%BB%BB%E5%8A%A1)
 - [康奈尔笔记法](https://github.com/lijianfeigeek/lijianfeigeek.github.io/wiki/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0%E6%B3%95)
-- [干法]()
+- [干法](https://github.com/lijianfeigeek/lijianfeigeek.github.io/wiki/%E5%B9%B2%E6%B3%95)
 ## 管理方法
 - [联盟（重新定义管理）](https://github.com/lijianfeigeek/lijianfeigeek.github.io/wiki/%E8%81%94%E7%9B%9F%EF%BC%88%E9%87%8D%E6%96%B0%E5%AE%9A%E4%B9%89%E7%AE%A1%E7%90%86%EF%BC%89)
 - [高绩效教练](https://github.com/lijianfeigeek/lijianfeigeek.github.io/wiki/%E9%AB%98%E7%BB%A9%E6%95%88%E6%95%99%E7%BB%83)
