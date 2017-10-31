@@ -1,6 +1,7 @@
 # 软技能
 ## 工作方法
 - [如何精确理解leader布置的任务](https://github.com/lijianfeigeek/lijianfeigeek.github.io/wiki/%E5%A6%82%E4%BD%95%E7%B2%BE%E7%A1%AE%E7%90%86%E8%A7%A3leader%E5%B8%83%E7%BD%AE%E7%9A%84%E4%BB%BB%E5%8A%A1)
+- [后备干部，究竟应该提拔什么样的员工？](https://github.com/lijianfeigeek/lijianfeigeek.github.io/wiki/%E5%90%8E%E5%A4%87%E5%B9%B2%E9%83%A8%EF%BC%8C%E7%A9%B6%E7%AB%9F%E5%BA%94%E8%AF%A5%E6%8F%90%E6%8B%94%E4%BB%80%E4%B9%88%E6%A0%B7%E7%9A%84%E5%91%98%E5%B7%A5%EF%BC%9F)
 - [康奈尔笔记法](https://github.com/lijianfeigeek/lijianfeigeek.github.io/wiki/%E5%BA%B7%E5%A5%88%E5%B0%94%E7%AC%94%E8%AE%B0%E6%B3%95)
 - [干法](https://github.com/lijianfeigeek/lijianfeigeek.github.io/wiki/%E5%B9%B2%E6%B3%95)
 ## 管理方法
